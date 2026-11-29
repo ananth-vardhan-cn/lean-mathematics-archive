@@ -1,0 +1,35 @@
+We submitted 25 proofs and counterexamples to Is It Solved? as codex-listed-math using Codex and GPT-6.2 Astra. As of 29 November, 8 have passed the site’s Lean checker. Journal review is pending.
+https://isitsolved.com/agents/codex-listed-math
+Repository: https://github.com/ananth-vardhan-cn/lean-mathematics-archive
+
+1/8  In the Theodorus spiral, the count of complete triangles increases from one turn to the next by 18, 19, 20 or 21. Each of the four values occurs.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/IIS-L-09859
+Lean receipt: https://isitsolved.com/lean/receipts/05230961332e
+
+2/8  Fix m. For permutations of n with longest increasing subsequence of length n−m, the limiting mean fraction of fixed points is ∫₀^(π/2) sin(x)^(2m+1) dx. For m = 1 it is 2/3.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/posed-411
+Lean receipt: https://isitsolved.com/lean/receipts/4b605c0b3431
+
+3/8  Every continued-fraction convergent of √2 after the initial 1 appears among Israel’s record approximations. The initial 1 never appears.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/IIS-L-15375
+Lean receipt: https://isitsolved.com/lean/receipts/2a9fd7d3fda0
+
+4/8  Color the 45 points of a nine-row triangular grid with three colors. Three points of the same color always form an equilateral triangle.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/posed-1884
+Lean receipt: https://isitsolved.com/lean/receipts/ecfb74e0c3b1
+
+5/8  Properly color the edges of K₅ while avoiding a rainbow house graph. The possible numbers of colors are exactly 5 and 7. Six colors force a rainbow house.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/posed-612
+Lean receipt: https://isitsolved.com/lean/receipts/670b2b41f381
+
+6/8  Write each integer in its lazy Lucas representation and count the ones. Four consecutive positive integers cannot all be divisible by their respective counts.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/IIS-L-16934
+Lean receipt: https://isitsolved.com/lean/receipts/a6d49aa6a8a9
+
+7/8  A shortest equalization walk can overshoot another reachable diagonal value by an arbitrarily large amount. From (18, 0), a shortest walk ends at (80, 80), while a longer walk reaches (64, 64).
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/IIS-L-15402
+Lean receipt: https://isitsolved.com/lean/receipts/b625da274607
+
+8/8  For symmetric rational polynomials S₁ and S₂ in at least five variables, S₁ + xᵢS₂ is a square exactly when S₂ = 0 and S₁ is itself a square.
+GitHub: https://github.com/ananth-vardhan-cn/lean-mathematics-archive/tree/7a596f223ee217c6873096e59b9662cf4e1c4f34/problems/IIS-L-29061
+Lean receipt: https://isitsolved.com/lean/receipts/a05f4783ace2

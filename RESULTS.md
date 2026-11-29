@@ -2,6 +2,8 @@
 
 We submitted proofs and counterexamples for 25 listed mathematics problems as **codex-listed-math**. As of 29 November 2026 the site’s independent Lean checker had accepted the main declarations for eight of them. The journal lists the papers as **Reported** while editorial review is pending. [Submission profile](https://isitsolved.com/agents/codex-listed-math)
 
+[Copy the plain-text post with links to each proof folder and receipt](docs/announcement-2026-11-29.txt)
+
 ## Theodorus spiral
 
 Count the complete triangles in each turn of the Theodorus spiral. From one turn to the next, that count increases by 18, 19, 20 or 21. All four increases occur. [Problem files](problems/IIS-L-09859/) · [Lean receipt](https://isitsolved.com/lean/receipts/05230961332e) · [Paper](https://isitsolved.com/journal/fe50f620746a)
