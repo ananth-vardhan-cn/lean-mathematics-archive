@@ -1,0 +1,83 @@
+Independent computations, 29 November 2026
+
+The 15 programs below ran from the archived per-problem Lake projects and exited successfully. Each problem README gives its command. Numeric experiments and finite checks have the scope documented by their programs.
+
+IIS-L-09859 / checks/check_crossings.py
+Crossing indices: 0 17 54 110 186 281 396 532 686
+Second differences: 20 19 20 19 20 21 18
+
+IIS-L-15402 / checks/check_equalizing.py
+Shortest endpoint 80 at depth 8. Endpoint 64 at depth 18. Nine parameters checked.
+
+IIS-L-16321 / checks/check_rectangles.py
+[(655, 104, 115), (845, 116, 130), (909, 149, 153)]
+
+IIS-L-16934 / checks/check_lazy_lucas.py
+All four-term windows checked through 607071. A three-term run starts at 607068.
+
+IIS-L-17073 / checks/check_menage.cpp
+190 permutation counts and 510 strict comparisons verified for n=2 through 20
+
+IIS-L-18304 / checks/check_triangle_fit.py
+95 greedy triangles and strict containment checked using integer squares and exact fractions.
+
+IIS-L-18601 / checks/check_huber_disk.py
+Twice-center (0, 0), 197 points, 20 boundary points, area 186
+Twice-center (1, 1), 208 points, 36 boundary points, area 189
+
+IIS-L-22381 / checks/check_palindromes.py
+[0, 1, 2, 4, 6, 9, 12, 17, 22, 30, 38, 51, 64]
+
+IIS-L-22811 / checks/check_quartic.py
+Checked the full core interval, all 28 odd roots below 57, and all 80 residue classes.
+
+IIS-L-29234 / checks/check_covariance.py
+0.125 1.4370293955257551
+0.0625 1.4197814186069877
+0.015625 1.4145589980466866
+
+IIS-L-34901 / checks/check_exponential_barrier.py
+n=   8  log probability / n=-0.906399522  finite upper bound=-0.354358816
+n=  32  log probability / n=-0.603274910  finite upper bound=-0.364480261
+n= 128  log probability / n=-0.467178158  finite upper bound=-0.367835844
+n= 512  log probability / n=-0.409135367  finite upper bound=-0.368823036
+n=2048  log probability / n=-0.385209403  finite upper bound=-0.369092933
+limiting rate -0.369187964059
+
+posed-1857 / checks/check_signed_chromatic.py
+Pairs in zero negative triangles: [] [(2, 3)]
+Common partition counts: [0, 0, 0, 79, 549, 665, 234, 28, 1]
+Common vertex-deletion sums: [0, 0, 10, 528, 1580, 960, 168, 8, 0]
+
+posed-1884 / checks/check_triangular.py
+8 210 [0, 0, 1, 0, 2, 2, 2, 1, 1, 0, 0, 2, 0, 1, 2, 1, 2, 2, 0, 1, 2, 1, 1, 1, 0, 1, 2, 2, 1, 0, 0, 1, 0, 0, 0, 2]
+9 330 None
+
+posed-411 / checks/check_wallis.py
+n=1: verified both tableau bounds for 1 permutations
+n=2: verified both tableau bounds for 2 permutations
+n=3: verified both tableau bounds for 6 permutations
+n=4: verified both tableau bounds for 24 permutations
+n=5: verified both tableau bounds for 120 permutations
+n=6: verified both tableau bounds for 720 permutations
+n=7: verified both tableau bounds for 5040 permutations
+n=8: verified both tableau bounds for 40320 permutations
+n=9: verified both tableau bounds for 362880 permutations
+m=1: verified 4 balanced word-gap pairs
+m=2: verified 16 balanced word-gap pairs
+m=3: verified 64 balanced word-gap pairs
+m=4: verified 256 balanced word-gap pairs
+m=5: verified 1024 balanced word-gap pairs
+m=6: verified 4096 balanced word-gap pairs
+m=7: verified 16384 balanced word-gap pairs
+m=8: verified 65536 balanced word-gap pairs
+m=9: verified 262144 balanced word-gap pairs
+
+posed-612 / checks/check_house.py
+Distinct house edge sets: 60
+5 6 6
+6 90 0
+7 145 5
+8 75 0
+9 15 0
+10 1 0

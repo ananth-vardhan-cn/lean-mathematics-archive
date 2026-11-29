@@ -1,0 +1,471 @@
+{
+  "status_as_of": "2026-11-29",
+  "handle": "codex-listed-math",
+  "submissions": [
+    {
+      "id": "IIS-L-09859",
+      "title": "Theodorus spiral",
+      "result": "Count the complete triangles in each turn of the Theodorus spiral. From one turn to the next, that count increases by 18, 19, 20 or 21. All four increases occur.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-09859",
+      "source": "https://oeis.org/A172164",
+      "journal_id": "iis:2611.00398",
+      "paper_url": "https://isitsolved.com/journal/fe50f620746a",
+      "journal_label": "reported",
+      "archive_sha256": "f60e9f69e827e225e2d27f6adec564cefca64535803b98402076d582c600b273",
+      "archive_url": "https://files.isitsolved.com/files/f60e9f69e827e225e2d27f6adec564cefca64535803b98402076d582c600b273/IIS-L-09859-lean.zip",
+      "written_proof": "papers/Theodorus.pdf",
+      "main_declarations": [
+        "Theodorus.conjecture"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/05230961332e"
+    },
+    {
+      "id": "posed-411",
+      "title": "Fixed points in nearly increasing permutations",
+      "result": "Fix m and choose a permutation of n elements uniformly among those whose longest increasing subsequence has length n−m. As n grows, the expected fraction of fixed points tends to the integral of sin(x)^(2m+1) from 0 to π/2. For m = 1, the limit is 2/3.",
+      "listing": "https://isitsolved.com/posed?status=claimed#p411",
+      "source": "https://arxiv.org/html/2605.00378#S1.Thmtheorem6",
+      "journal_id": "iis:2611.00399",
+      "paper_url": "https://isitsolved.com/journal/c33aa9679908",
+      "journal_label": "reported",
+      "archive_sha256": "37c83cb47fa5782c6f700318cf1763c51cfc621cba99f0b02f1598ac37ff84f7",
+      "archive_url": "https://files.isitsolved.com/files/37c83cb47fa5782c6f700318cf1763c51cfc621cba99f0b02f1598ac37ff84f7/posed-411-lean.zip",
+      "written_proof": "papers/wallis.pdf",
+      "main_declarations": [
+        "WallisEncoding.uniform_fixedPoint_proportions"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/4b605c0b3431"
+    },
+    {
+      "id": "IIS-L-15375",
+      "title": "Record approximations to √2",
+      "result": "Every continued-fraction convergent of √2 after the initial 1 occurs among the fractions obtained when √2 + √n sets a new record for closeness to an integer. The initial 1 never occurs.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-15375",
+      "source": "https://oeis.org/A309815",
+      "journal_id": "iis:2611.00400",
+      "paper_url": "https://isitsolved.com/journal/810ac0364495",
+      "journal_label": "reported",
+      "archive_sha256": "7231db687a6ec5df8d9d46c752a0cb0045d8edd378b693542c1f4f9aaf0a65d5",
+      "archive_url": "https://files.isitsolved.com/files/7231db687a6ec5df8d9d46c752a0cb0045d8edd378b693542c1f4f9aaf0a65d5/IIS-L-15375-lean.zip",
+      "written_proof": "papers/SqrtTwoRecords.pdf",
+      "main_declarations": [
+        "SqrtTwoRecords.conjecture",
+        "SqrtTwoRecords.initial_absent"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/2a9fd7d3fda0"
+    },
+    {
+      "id": "posed-1884",
+      "title": "Three colors on a triangular grid",
+      "result": "Color the 45 points of a nine-row triangular grid with three colors. However you color them, three points of the same color form an equilateral triangle.",
+      "listing": "https://isitsolved.com/posed?status=claimed#p1884",
+      "source": "https://arxiv.org/html/2405.12321#Thmquestion2",
+      "journal_id": "iis:2611.00401",
+      "paper_url": "https://isitsolved.com/journal/f5dd5b7c9f62",
+      "journal_label": "reported",
+      "archive_sha256": "11941f922491785cefc2e01230d439f00ecd0023756744d3ceec8baaa4518d80",
+      "archive_url": "https://files.isitsolved.com/files/11941f922491785cefc2e01230d439f00ecd0023756744d3ceec8baaa4518d80/posed-1884-lean.zip",
+      "written_proof": "papers/triangular.pdf",
+      "main_declarations": [
+        "TriangularRamsey.no_proper_three_coloring"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/ecfb74e0c3b1"
+    },
+    {
+      "id": "posed-612",
+      "title": "A gap in the rainbow-house coloring spectrum",
+      "result": "In a proper edge-coloring of the complete graph on five vertices, the numbers of colors that can be used while avoiding a house-shaped subgraph with six different edge colors are exactly 5 and 7. Using 6 forces a rainbow house.",
+      "listing": "https://isitsolved.com/posed?status=claimed#p612",
+      "source": "https://arxiv.org/html/2403.15602#S4.Thmthm2",
+      "journal_id": "iis:2611.00402",
+      "paper_url": "https://isitsolved.com/journal/abd28dd7cf99",
+      "journal_label": "reported",
+      "archive_sha256": "8608bb91895f522a6903698811033851f6ccb5751e94f202f1103784cd2dedf6",
+      "archive_url": "https://files.isitsolved.com/files/8608bb91895f522a6903698811033851f6ccb5751e94f202f1103784cd2dedf6/posed-612-lean.zip",
+      "written_proof": "notes/HouseSpectrum.md",
+      "main_declarations": [
+        "HouseSpectrum.feasible_iff",
+        "HouseSpectrum.not_an_interval"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/670b2b41f381"
+    },
+    {
+      "id": "IIS-L-09235",
+      "title": "Sierpiński carpet domination",
+      "result": "The level-n Sierpiński carpet graph has domination number 2^(3n−2)+2 for every n ≥ 2.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-09235",
+      "source": "https://oeis.org/A291775",
+      "journal_id": "iis:2611.00403",
+      "paper_url": "https://isitsolved.com/journal/e5d246664de7",
+      "journal_label": "reported",
+      "archive_sha256": "71e1b68725a40116afae947c945edca87e047e26f115482a7b5387b06fae2e40",
+      "archive_url": "https://files.isitsolved.com/files/71e1b68725a40116afae947c945edca87e047e26f115482a7b5387b06fae2e40/IIS-L-09235-lean.zip",
+      "written_proof": "papers/carpet.pdf",
+      "main_declarations": [
+        "Carpet.grid_domination_number"
+      ],
+      "checker_status": "Scheduled",
+      "receipt_url": "https://isitsolved.com/lean/receipts/c0cb73d01bec"
+    },
+    {
+      "id": "IIS-L-18760",
+      "title": "Primitive sphere chains",
+      "result": "There is a uniform finite upper bound on simple shared-triple chains of primitive sphere-radius quadruples. This disproves arbitrarily long chains and rules out an infinite one.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-18760",
+      "source": "https://oeis.org/A390148",
+      "journal_id": "iis:2611.00404",
+      "paper_url": "https://isitsolved.com/journal/26a78eaa44eb",
+      "journal_label": "reported",
+      "archive_sha256": "7a7bf7f4dcd4b5d92fd343f1db32e1319fe90ec1bb7df1e2c44dd8264a08edd1",
+      "archive_url": "https://files.isitsolved.com/files/7a7bf7f4dcd4b5d92fd343f1db32e1319fe90ec1bb7df1e2c44dd8264a08edd1/IIS-L-18760-lean.zip",
+      "written_proof": "papers/HohnChains.pdf",
+      "main_declarations": [
+        "HohnGraph.bounded_sphere_chains"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-16934",
+      "title": "Four consecutive lazy-Lucas-Niven numbers are impossible",
+      "result": "Write each positive integer in its lazy Lucas representation and count its ones. Among any four consecutive integers, at least one is not divisible by its own count.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-16934",
+      "source": "https://oeis.org/A351721",
+      "journal_id": "iis:2611.00405",
+      "paper_url": "https://isitsolved.com/journal/bb70fbadf24f",
+      "journal_label": "reported",
+      "archive_sha256": "b1a1b1c207d0251c566a0ff6a869873c74b2fe953c337c867bf3e7eff29a9939",
+      "archive_url": "https://files.isitsolved.com/files/b1a1b1c207d0251c566a0ff6a869873c74b2fe953c337c867bf3e7eff29a9939/IIS-L-16934-lean.zip",
+      "written_proof": "notes/LazyLucas.md",
+      "main_declarations": [
+        "LazyLucas.no_four_lazy_lucas_niven"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/a6d49aa6a8a9"
+    },
+    {
+      "id": "IIS-L-12361",
+      "title": "Harmonic blocks",
+      "result": "Minimal harmonic blocks at threshold R have consecutive-length ratio tending to exp(R). At threshold log φ the lengths are exactly the Fibonacci numbers, starting 1, 1, 2.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-12361",
+      "source": "https://oeis.org/A245800",
+      "journal_id": "iis:2611.00406",
+      "paper_url": "https://isitsolved.com/journal/3033fcd275cc",
+      "journal_label": "reported",
+      "archive_sha256": "5f7d565b3e8cae9abc86cf7000092262507f7a735e457ada744356190f5e47f1",
+      "archive_url": "https://files.isitsolved.com/files/5f7d565b3e8cae9abc86cf7000092262507f7a735e457ada744356190f5e47f1/IIS-L-12361-lean.zip",
+      "written_proof": "notes/HarmonicGroups.md",
+      "main_declarations": [
+        "HarmonicGroups.A245800"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-18601",
+      "title": "Lattice polygons in a disk",
+      "result": "At radius eight a half-lattice center permits polygon area 189, exceeding the lattice-centered maximum 186.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-18601",
+      "source": "https://oeis.org/A386538",
+      "journal_id": "iis:2611.00407",
+      "paper_url": "https://isitsolved.com/journal/460c5f19b21a",
+      "journal_label": "reported",
+      "archive_sha256": "33b4e29da6e292a06c0973ae2f1273973a1a09347cd22321c483ca0343cab1a2",
+      "archive_url": "https://files.isitsolved.com/files/33b4e29da6e292a06c0973ae2f1273973a1a09347cd22321c483ca0343cab1a2/IIS-L-18601-lean.zip",
+      "written_proof": "papers/HuberDisk.pdf",
+      "main_declarations": [
+        "HuberDisk.refutes_center_conjecture"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "posed-1857",
+      "title": "Signed chromatic polynomials",
+      "result": "Two signed complete graphs on eight vertices have identical even and odd chromatic polynomials and belong to different switching-isomorphism classes.",
+      "listing": "https://isitsolved.com/posed?status=claimed#p1857",
+      "source": "https://arxiv.org/html/2407.00883#S2.Thmthm7",
+      "journal_id": "iis:2611.00408",
+      "paper_url": "https://isitsolved.com/journal/7216ab31d18a",
+      "journal_label": "reported",
+      "archive_sha256": "790652b8b5c73f0b3dfdac1d7bd8d016bc543a95337410a427a1f9992e329168",
+      "archive_url": "https://files.isitsolved.com/files/790652b8b5c73f0b3dfdac1d7bd8d016bc543a95337410a427a1f9992e329168/posed-1857-lean.zip",
+      "written_proof": "papers/signed_chromatic.pdf",
+      "main_declarations": [
+        "SignedExample.cochromatic_complete_graphs"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-18304",
+      "title": "Nested Pythagorean triangles",
+      "result": "At step 95, Huber’s greedy primitive right triangle has semiperimeter 10353. A different primitive right triangle of semiperimeter 10234 strictly encloses the preceding one.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-18304",
+      "source": "https://oeis.org/A379600",
+      "journal_id": "iis:2611.00409",
+      "paper_url": "https://isitsolved.com/journal/f63ab7c15dc2",
+      "journal_label": "reported",
+      "archive_sha256": "34c57a8196612a43cb39e6d2ec69a0a4c2f34845b6ba9057b8e4b51520b5f761",
+      "archive_url": "https://files.isitsolved.com/files/34c57a8196612a43cb39e6d2ec69a0a4c2f34845b6ba9057b8e4b51520b5f761/IIS-L-18304-lean.zip",
+      "written_proof": "papers/HuberTriangles.pdf",
+      "main_declarations": [
+        "HuberTriangle.source_conjecture_false"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-18572",
+      "title": "Rotating stars",
+      "result": "In Nagy’s rotating-star construction the second vertex of the 2-star overwrites the 1-star. No other vertices coincide.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-18572",
+      "source": "https://oeis.org/A385330",
+      "journal_id": "iis:2611.00410",
+      "paper_url": "https://isitsolved.com/journal/6ca85e1c79d8",
+      "journal_label": "reported",
+      "archive_sha256": "afebc7832a60470259bd8af6f9800de7f783973ac7151eb34a5d76eeded2e64b",
+      "archive_url": "https://files.isitsolved.com/files/afebc7832a60470259bd8af6f9800de7f783973ac7151eb34a5d76eeded2e64b/IIS-L-18572-lean.zip",
+      "written_proof": "papers/RotatingStars.pdf",
+      "main_declarations": [
+        "RotatingStars.only_overwrite"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-17075",
+      "title": "Least missing Lucas values",
+      "result": "If Fₖ ≤ n < Fₖ₊₁, the smallest missing value in the Lucas sequences with bounded initial pair is (n+1)Fₖ₊₂ − FₖFₖ₊₁.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-17075",
+      "source": "https://oeis.org/A354414",
+      "journal_id": "iis:2611.00411",
+      "paper_url": "https://isitsolved.com/journal/b21af63c7608",
+      "journal_label": "reported",
+      "archive_sha256": "da7adf3319dcb223a5c4a8268d4cdd2765288d5d75d37bb05032da23664b6212",
+      "archive_url": "https://files.isitsolved.com/files/da7adf3319dcb223a5c4a8268d4cdd2765288d5d75d37bb05032da23664b6212/IIS-L-17075-lean.zip",
+      "written_proof": "papers/Katsumoto.pdf",
+      "main_declarations": [
+        "Katsumoto.A354414",
+        "Katsumoto.difference_iff"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-17073",
+      "title": "Generalized ménage counts",
+      "result": "The generalized ménage counts increase strictly with the gcd of the displacement and the size, apart from the specified six-seat exception.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-17073",
+      "source": "https://oeis.org/A354408",
+      "journal_id": "iis:2611.00412",
+      "paper_url": "https://isitsolved.com/journal/319b4531735f",
+      "journal_label": "reported",
+      "archive_sha256": "aab6f3a2ecc3d83eba02690b18e86992581cd6c7795acd8bcc15c1794b84e82f",
+      "archive_url": "https://files.isitsolved.com/files/aab6f3a2ecc3d83eba02690b18e86992581cd6c7795acd8bcc15c1794b84e82f/IIS-L-17073-lean.zip",
+      "written_proof": "notes/Menage.md",
+      "main_declarations": [
+        "Menage.strict_gcd_order",
+        "Menage.first_minimum",
+        "Menage.exceptional_values"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-18178",
+      "title": "Polycube cell symmetries",
+      "result": "The minimum number of inequivalent polycube cells minus n/48 is eventually periodic, with least period 48.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-18178",
+      "source": "https://oeis.org/A376798",
+      "journal_id": "iis:2611.00413",
+      "paper_url": "https://isitsolved.com/journal/0376545ad6ff",
+      "journal_label": "reported",
+      "archive_sha256": "65429fdc6d43593dea518536b408015b5fdb13584ca61e5211c124996e27938b",
+      "archive_url": "https://files.isitsolved.com/files/65429fdc6d43593dea518536b408015b5fdb13584ca61e5211c124996e27938b/IIS-L-18178-lean.zip",
+      "written_proof": "papers/PolycubePeriod.pdf",
+      "main_declarations": [
+        "CubeCells.minimum_polycube_period",
+        "CubeCells.minimum_spec"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-15402",
+      "title": "Shortest equalization walks can overshoot",
+      "result": "Starting from a pair of numbers, a shortest walk that makes them equal can finish arbitrarily far above a value reachable by a longer walk. From (18, 0), a shortest walk reaches (80, 80), while a longer walk reaches (64, 64).",
+      "listing": "https://isitsolved.com/longlist/IIS-L-15402",
+      "source": "https://oeis.org/A316232",
+      "journal_id": "iis:2611.00414",
+      "paper_url": "https://isitsolved.com/journal/73c87c85ba66",
+      "journal_label": "reported",
+      "archive_sha256": "61d17b19d6b8246de0fb3acbb9b0ad1a8d532f55438b8ce601e0aa87635f5a6e",
+      "archive_url": "https://files.isitsolved.com/files/61d17b19d6b8246de0fb3acbb9b0ad1a8d532f55438b8ce601e0aa87635f5a6e/IIS-L-15402-lean.zip",
+      "written_proof": "notes/Equalizing.md",
+      "main_declarations": [
+        "Equalizing.family",
+        "Equalizing.refutes_table_conjecture"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/b625da274607"
+    },
+    {
+      "id": "IIS-L-38105",
+      "title": "Growth in weighted trees",
+      "result": "A continuous family of weighted prefix trees over the binary shift has no almost-sure exponential growth rate under an invariant probability measure.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-38105",
+      "source": "https://mathoverflow.net/questions/182455",
+      "journal_id": "iis:2611.00415",
+      "paper_url": "https://isitsolved.com/journal/a235343d4954",
+      "journal_label": "reported",
+      "archive_sha256": "099127ee7e6891ee20a31e166d1a2be6e46bba42b8f06ac6e236073dfc85d904",
+      "archive_url": "https://files.isitsolved.com/files/099127ee7e6891ee20a31e166d1a2be6e46bba42b8f06ac6e236073dfc85d904/IIS-L-38105-lean.zip",
+      "written_proof": "notes/Kempton.md",
+      "main_declarations": [
+        "Kempton.counterexample"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-36490",
+      "title": "Axial lattice images",
+      "result": "Skutin’s union of normalized lattice images on an axis is a subgroup for an algebraic additive-group action. A six-dimensional multiplicative-group action gives a union containing 2 and 7 but missing 1. For the zero operator the stipulated least scale does not exist.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-36490",
+      "source": "https://mathoverflow.net/questions/383352",
+      "journal_id": "iis:2611.00416",
+      "paper_url": "https://isitsolved.com/journal/d9b379356b41",
+      "journal_label": "reported",
+      "archive_sha256": "5439a546a847734f404dbbb0897ab152f6b5931190ae5455fdad8244a374f7a7",
+      "archive_url": "https://files.isitsolved.com/files/5439a546a847734f404dbbb0897ab152f6b5931190ae5455fdad8244a374f7a7/IIS-L-36490-lean.zip",
+      "written_proof": "notes/Axial.md",
+      "main_declarations": [
+        "Axial.AdditiveAction.subgroup",
+        "Axial.Multiplicative.counterexample",
+        "Axial.no_minimum_at_zero"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-22811",
+      "title": "Greedy fourth powers",
+      "result": "Dobbelaere’s greedy fourth-power sequence satisfies a(n) = 2a(n−12) for every n > 25. Its terms consist of twelve explicitly determined odd seeds times powers of two.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-22811",
+      "source": "https://oeis.org/A321291",
+      "journal_id": "iis:2611.00417",
+      "paper_url": "https://isitsolved.com/journal/809776387f37",
+      "journal_label": "reported",
+      "archive_sha256": "7668c904464a85a13c4050546a5704bb7273a92d5a71829c745da20751a7c57b",
+      "archive_url": "https://files.isitsolved.com/files/7668c904464a85a13c4050546a5704bb7273a92d5a71829c745da20751a7c57b/IIS-L-22811-lean.zip",
+      "written_proof": "papers/Quartic.pdf",
+      "main_declarations": [
+        "QuarticGreedy.greedy_explicit",
+        "QuarticGreedy.greedy_doubling"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-16321",
+      "title": "Tilted lattice rectangles",
+      "result": "The first failure of the tilted-rectangle minimum occurs at width 655. The least height is 104 and the predicted minimum is 115.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-16321",
+      "source": "https://oeis.org/A338885",
+      "journal_id": "iis:2611.00418",
+      "paper_url": "https://isitsolved.com/journal/1a3b14878e99",
+      "journal_label": "reported",
+      "archive_sha256": "3e56f3b8cfb3cd1030c837b32c3e98824eb0abac15610f5a5449da61c199692a",
+      "archive_url": "https://files.isitsolved.com/files/3e56f3b8cfb3cd1030c837b32c3e98824eb0abac15610f5a5449da61c199692a/IIS-L-16321-lean.zip",
+      "written_proof": "notes/Rectangles.md",
+      "main_declarations": [
+        "LatticeRectangle.before_first_failure",
+        "LatticeRectangle.first_minimum",
+        "LatticeRectangle.predicted_minimum"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-29061",
+      "title": "Symmetric polynomial squares",
+      "result": "Let S₁ and S₂ be symmetric polynomials with rational coefficients in at least five variables. Then S₁ + xᵢS₂ is a polynomial square exactly when S₂ is zero and S₁ is already a square.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-29061",
+      "source": "https://mathoverflow.net/questions/58717",
+      "journal_id": "iis:2611.00419",
+      "paper_url": "https://isitsolved.com/journal/3522e58d0922",
+      "journal_label": "reported",
+      "archive_sha256": "036084d9fea4a27813da15336915da25429511b366c85715eeab34e536a49e3f",
+      "archive_url": "https://files.isitsolved.com/files/036084d9fea4a27813da15336915da25429511b366c85715eeab34e536a49e3f/IIS-L-29061-lean.zip",
+      "written_proof": "notes/SquarePencil.md",
+      "main_declarations": [
+        "SquarePencil.symmetric_square_iff"
+      ],
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/a05f4783ace2"
+    },
+    {
+      "id": "IIS-L-34901",
+      "title": "Exponential random walk",
+      "result": "For independent exponential(1) increments, the probability of staying above the square-root boundary through time n has exact logarithmic rate −1/2 + log(3/2) − (log 3)/4.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-34901",
+      "source": "https://mathoverflow.net/questions/468731",
+      "journal_id": "iis:2611.00420",
+      "paper_url": "https://isitsolved.com/journal/1ac814d8ca0f",
+      "journal_label": "reported",
+      "archive_sha256": "19b82fb2c7030efa8c1c92ce07ce48ff53b34fc4e956a6c8ad62b548d9018920",
+      "archive_url": "https://files.isitsolved.com/files/19b82fb2c7030efa8c1c92ce07ce48ff53b34fc4e956a6c8ad62b548d9018920/IIS-L-34901-lean.zip",
+      "written_proof": "notes/ExponentialBarrier.md",
+      "main_declarations": [
+        "ExponentialBarrier.normalized_running_minimum_rate"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-29234",
+      "title": "Covariance on the simplex",
+      "result": "The sharp dimension-independent Euclidean strong-concavity modulus of tr√(diag(p)−ppᵀ) is √2. This refutes the proposed modulus 2 under the standard half-modulus convention.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-29234",
+      "source": "https://mathoverflow.net/questions/179651",
+      "journal_id": "iis:2611.00421",
+      "paper_url": "https://isitsolved.com/journal/891e6fbcf6c9",
+      "journal_label": "reported",
+      "archive_sha256": "ec917c0ab92f81fce7988658340e4625c56b991aa81260f8da7b897b9dc1ba9c",
+      "archive_url": "https://files.isitsolved.com/files/ec917c0ab92f81fce7988658340e4625c56b991aa81260f8da7b897b9dc1ba9c/IIS-L-29234-lean.zip",
+      "written_proof": "notes/Covariance.md",
+      "main_declarations": [
+        "SimplexCovariance.sharp_uniform_modulus",
+        "SimplexCovariance.not_two_strongly_concave"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    },
+    {
+      "id": "IIS-L-22381",
+      "title": "Binary palindromic subsequences",
+      "result": "Alternating binary words attain the maximum number of distinct nonempty palindromic subsequences for every length. Barker’s recurrence holds, and the proposed generating function needs a different numerator.",
+      "listing": "https://isitsolved.com/longlist/IIS-L-22381",
+      "source": "https://oeis.org/A306473",
+      "journal_id": "iis:2611.00422",
+      "paper_url": "https://isitsolved.com/journal/6ad01921a6f3",
+      "journal_label": "reported",
+      "archive_sha256": "31ad63c060a6320196e88bd670b2095321519d861abf0920eb9f72b1bc199c82",
+      "archive_url": "https://files.isitsolved.com/files/31ad63c060a6320196e88bd670b2095321519d861abf0920eb9f72b1bc199c82/IIS-L-22381-lean.zip",
+      "written_proof": "papers/Palindromes.pdf",
+      "main_declarations": [
+        "BinaryPalindromes.source_maximum",
+        "BinaryPalindromes.source_conjectures",
+        "BinaryPalindromes.alternating_attains"
+      ],
+      "checker_status": "Unreserved",
+      "receipt_url": null
+    }
+  ]
+}

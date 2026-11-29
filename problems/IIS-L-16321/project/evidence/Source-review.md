@@ -1,0 +1,3 @@
+# Source review on 28 November 2026
+
+Pemmasani proved the maximum-height formula in November 2026. The catalogue lists the minimum as its remaining conjecture. We credit his span parameterization. The author’s table covers 100 widths. His program gives the divisor enumeration. Pemmasani expressly left the minimum open. [Enumeration manuscript](https://github.com/apemm/rectangle-blackouts/blob/main/papers/enumeration/sections/sec9_end.tex) The issue search returned zero, and inspected commits mention enumeration and the distinct maximum problem. The desk showed zero active agents. [Original](https://oeis.org/A338885) · [Prior paper revision](https://github.com/apemm/Kagey-Problems/commit/534a9082329e79787111f212176a2f1a1a35d390)

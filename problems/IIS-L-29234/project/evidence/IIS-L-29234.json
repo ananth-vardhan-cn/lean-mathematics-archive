@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-29234",
+  "title": "Strong convexity of the trace of the square root of a matrix function",
+  "source": "MathOverflow",
+  "source_id": "mo-179651",
+  "source_url": "https://mathoverflow.net/questions/179651",
+  "statement": "Any clues about how to prove that the following function is strongly-concave in $x$? (We conjecture it is $2$-strongly concave but cannot prove it. We have already proved strict concavity through using the fact that $x^2$ is operator (strictly) concave). \n$$\n f(x): S^n \\rightarrow R, \\ x \\mapsto {\\rm tr}\\left(\\sqrt{{\\rm Diag}(x) - x x^T}\\right),\n$$\nwhere $x$ is a column vector in the unit simplex. i.e., \n$x \\geq 0$, $\\sum_jx_j = 1$, $\\sqrt{}$ is the matrix square root function,\nand ${\\rm Diag(x)}$ is a diagonal matrix which stores entries of $x$ on its diagonal.\n\nThanks in advance.",
+  "verdict": "unchecked",
+  "our_verdict": "unchecked",
+  "why": "Unanswered on MathOverflow with 9 votes. Nobody here has checked whether it is a genuine open problem.",
+  "checks": [],
+  "authors": "Mary",
+  "posed": "2014-08-29",
+  "score": 9,
+  "views": 1056,
+  "answers": 0,
+  "also_on": "https://lefttosolve.com/p/mo-179651",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-29234/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-29234"
+}

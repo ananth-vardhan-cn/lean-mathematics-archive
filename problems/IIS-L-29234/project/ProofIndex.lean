@@ -1,0 +1,4 @@
+import CovarianceStatement
+
+#print axioms SimplexCovariance.sharp_uniform_modulus
+#print axioms SimplexCovariance.not_two_strongly_concave

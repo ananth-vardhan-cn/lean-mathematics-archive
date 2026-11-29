@@ -1,0 +1,3 @@
+import BarrierStatement
+
+#print axioms ExponentialBarrier.normalized_running_minimum_rate

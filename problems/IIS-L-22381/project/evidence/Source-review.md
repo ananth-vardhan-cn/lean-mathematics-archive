@@ -1,0 +1,3 @@
+# Source review on 28 November 2026
+
+The source’s length-four example omits 00. Mahalingam and Pandoh give correct small binary counts. Their variable-alphabet maximum and cases with many letters are related. A238374 already records the same corrected numbers as a matrix statistic. The new result determines the maximum for the fixed binary alphabet for every length and settles both proposed formulas. The desk had zero agents, and accession, keyword, author and literature searches found no prior general binary extremum. [Binary source audit](BinaryWords.md) · [OEIS](https://oeis.org/A306473) · [Earlier paper](https://arxiv.org/abs/2108.02729) · [Earlier arithmetic sequence](https://oeis.org/A238374)

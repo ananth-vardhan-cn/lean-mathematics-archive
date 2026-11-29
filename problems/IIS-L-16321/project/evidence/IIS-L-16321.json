@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-16321",
+  "title": "A338885: Irregular triangle read by rows in which the n-th row lists all numbers k such that there exists a diagonal lattice rectangle touc",
+  "source": "OEIS",
+  "source_id": "oeis-a338885",
+  "source_url": "https://oeis.org/A338885",
+  "statement": "Conjecture: The smallest number in the n-th row is A228286(n). · Theorem: The largest number in the n-th row is A033638(n). [Conjectured by Peter Kagey, Nov 14 2020]",
+  "verdict": "oeis",
+  "our_verdict": "oeis",
+  "why": "A conjecture written in an OEIS entry, usually supported by computation. Nobody here has checked whether it has been settled since.",
+  "checks": [],
+  "authors": null,
+  "posed": null,
+  "score": null,
+  "views": null,
+  "answers": null,
+  "also_on": "https://lefttosolve.com/p/oeis-a338885",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-16321/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-16321"
+}

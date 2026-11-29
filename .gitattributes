@@ -1,0 +1,2 @@
+# Preserve every byte of the published project archives on all platforms.
+problems/**/project/** -text

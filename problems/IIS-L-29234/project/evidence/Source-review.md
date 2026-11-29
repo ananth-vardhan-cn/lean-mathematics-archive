@@ -1,0 +1,3 @@
+# Source review on 28 November 2026
+
+Ahipaşaoğlu, Li and Natarajan’s Theorem 3 already established qualitative strong concavity. The source explicitly proposed the quantitative modulus 2. A 2019 follow-up identified the missing explicit modulus. The contribution counted here is the sharp value √2 under the standard Euclidean half-modulus convention. Earlier eigenvalue bounds supply one ingredient. We found no previous determination of the modulus or claimant on it. [Qualitative theorem](https://optimization-online.org/wp-content/uploads/2013/09/4034.pdf) · [Discussion of the missing value, Remark 2](https://arxiv.org/abs/1909.05591) · [Question](https://mathoverflow.net/questions/179651)

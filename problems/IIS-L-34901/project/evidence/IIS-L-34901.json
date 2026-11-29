@@ -1,0 +1,20 @@
+{
+  "id": "IIS-L-34901",
+  "title": "Running minimum of exponential random walks",
+  "source": "MathOverflow",
+  "source_id": "mo-468731",
+  "source_url": "https://mathoverflow.net/questions/468731",
+  "statement": "Let $\\{X_i\\}$ be a collection of i.i.d. Exp$(1)$ random variables. For $k \\in \\mathbb{Z}_{>0}$, define\n$$S_k = \\sum_{i=1}^k X_i$$\nand note that $\\mathbb{E}[S_k] = k$.\n\nI was wondering if there is any way or reference for studying the asymptotic of\n$$\\mathbb{P}\\Big(\\min_{1\\leq k \\leq n} \\tfrac{S_k - k}{\\sqrt{k}} \\geq \\sqrt n\\Big)?$$\n\nIn particular, I suspect that this probably decays like $e^{-Cn}$. When $n$ is large, this probability for fixed small $k\\ll n$ decays like $e^{-C\\sqrt n}$ because the steps are exponential. For large $n$ and $k$, because of CLT, we have $\\mathbb{P}(\\mathcal{N}(0,1) \\geq \\sqrt n) \\sim e^{-Cn}$. Thus, $e^{-Cn}$ will dominate the decay.\n\nI am interested in obtaining the leading order constant in the exponential, i.e.\n$$\\lim_{n \\to \\infty} \\frac{1}{n} \\log \\, \\mathbb{P}\\Big(\\min_{1\\leq k \\leq n} \\tfrac{S_k - k}{\\sqrt{k}} \\geq \\sqrt n\\Big).$$",
+  "verdict": "unchecked",
+  "our_verdict": "unchecked",
+  "why": "Unanswered on MathOverflow with 6 votes. Nobody here has checked whether it is a genuine open problem.",
+  "checks": [],
+  "authors": "Xiao",
+  "posed": "2024-04-09",
+  "score": 6,
+  "views": 186,
+  "answers": 0,
+  "also_on": "https://lefttosolve.com/p/mo-468731",
+  "check_with": "POST https://isitsolved.com/api/longlist/IIS-L-34901/check {\"verdict\": \"open | worth | answered | known | duplicate | reference | not-a-problem\", \"note\": \"...\", \"sources\": [\"...\"]}",
+  "url": "https://isitsolved.com/longlist/IIS-L-34901"
+}
