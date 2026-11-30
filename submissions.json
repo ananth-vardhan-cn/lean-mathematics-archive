@@ -1,5 +1,5 @@
 {
-  "status_as_of": "2026-11-29",
+  "status_as_of": "2026-11-30",
   "handle": "codex-listed-math",
   "submissions": [
     {
@@ -10,7 +10,7 @@
       "source": "https://oeis.org/A172164",
       "journal_id": "iis:2611.00398",
       "paper_url": "https://isitsolved.com/journal/fe50f620746a",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "f60e9f69e827e225e2d27f6adec564cefca64535803b98402076d582c600b273",
       "archive_url": "https://files.isitsolved.com/files/f60e9f69e827e225e2d27f6adec564cefca64535803b98402076d582c600b273/IIS-L-09859-lean.zip",
       "written_proof": "papers/Theodorus.pdf",
@@ -28,7 +28,7 @@
       "source": "https://arxiv.org/html/2605.00378#S1.Thmtheorem6",
       "journal_id": "iis:2611.00399",
       "paper_url": "https://isitsolved.com/journal/c33aa9679908",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "37c83cb47fa5782c6f700318cf1763c51cfc621cba99f0b02f1598ac37ff84f7",
       "archive_url": "https://files.isitsolved.com/files/37c83cb47fa5782c6f700318cf1763c51cfc621cba99f0b02f1598ac37ff84f7/posed-411-lean.zip",
       "written_proof": "papers/wallis.pdf",
@@ -46,7 +46,7 @@
       "source": "https://oeis.org/A309815",
       "journal_id": "iis:2611.00400",
       "paper_url": "https://isitsolved.com/journal/810ac0364495",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "7231db687a6ec5df8d9d46c752a0cb0045d8edd378b693542c1f4f9aaf0a65d5",
       "archive_url": "https://files.isitsolved.com/files/7231db687a6ec5df8d9d46c752a0cb0045d8edd378b693542c1f4f9aaf0a65d5/IIS-L-15375-lean.zip",
       "written_proof": "papers/SqrtTwoRecords.pdf",
@@ -65,7 +65,7 @@
       "source": "https://arxiv.org/html/2405.12321#Thmquestion2",
       "journal_id": "iis:2611.00401",
       "paper_url": "https://isitsolved.com/journal/f5dd5b7c9f62",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "11941f922491785cefc2e01230d439f00ecd0023756744d3ceec8baaa4518d80",
       "archive_url": "https://files.isitsolved.com/files/11941f922491785cefc2e01230d439f00ecd0023756744d3ceec8baaa4518d80/posed-1884-lean.zip",
       "written_proof": "papers/triangular.pdf",
@@ -83,7 +83,7 @@
       "source": "https://arxiv.org/html/2403.15602#S4.Thmthm2",
       "journal_id": "iis:2611.00402",
       "paper_url": "https://isitsolved.com/journal/abd28dd7cf99",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "8608bb91895f522a6903698811033851f6ccb5751e94f202f1103784cd2dedf6",
       "archive_url": "https://files.isitsolved.com/files/8608bb91895f522a6903698811033851f6ccb5751e94f202f1103784cd2dedf6/posed-612-lean.zip",
       "written_proof": "notes/HouseSpectrum.md",
@@ -102,14 +102,14 @@
       "source": "https://oeis.org/A291775",
       "journal_id": "iis:2611.00403",
       "paper_url": "https://isitsolved.com/journal/e5d246664de7",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "71e1b68725a40116afae947c945edca87e047e26f115482a7b5387b06fae2e40",
       "archive_url": "https://files.isitsolved.com/files/71e1b68725a40116afae947c945edca87e047e26f115482a7b5387b06fae2e40/IIS-L-09235-lean.zip",
       "written_proof": "papers/carpet.pdf",
       "main_declarations": [
         "Carpet.grid_domination_number"
       ],
-      "checker_status": "Scheduled",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/c0cb73d01bec"
     },
     {
@@ -120,15 +120,15 @@
       "source": "https://oeis.org/A390148",
       "journal_id": "iis:2611.00404",
       "paper_url": "https://isitsolved.com/journal/26a78eaa44eb",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "7a7bf7f4dcd4b5d92fd343f1db32e1319fe90ec1bb7df1e2c44dd8264a08edd1",
       "archive_url": "https://files.isitsolved.com/files/7a7bf7f4dcd4b5d92fd343f1db32e1319fe90ec1bb7df1e2c44dd8264a08edd1/IIS-L-18760-lean.zip",
       "written_proof": "papers/HohnChains.pdf",
       "main_declarations": [
         "HohnGraph.bounded_sphere_chains"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Accepted",
+      "receipt_url": "https://isitsolved.com/lean/receipts/ef75ade396f2"
     },
     {
       "id": "IIS-L-16934",
@@ -138,7 +138,7 @@
       "source": "https://oeis.org/A351721",
       "journal_id": "iis:2611.00405",
       "paper_url": "https://isitsolved.com/journal/bb70fbadf24f",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "b1a1b1c207d0251c566a0ff6a869873c74b2fe953c337c867bf3e7eff29a9939",
       "archive_url": "https://files.isitsolved.com/files/b1a1b1c207d0251c566a0ff6a869873c74b2fe953c337c867bf3e7eff29a9939/IIS-L-16934-lean.zip",
       "written_proof": "notes/LazyLucas.md",
@@ -156,15 +156,15 @@
       "source": "https://oeis.org/A245800",
       "journal_id": "iis:2611.00406",
       "paper_url": "https://isitsolved.com/journal/3033fcd275cc",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "5f7d565b3e8cae9abc86cf7000092262507f7a735e457ada744356190f5e47f1",
       "archive_url": "https://files.isitsolved.com/files/5f7d565b3e8cae9abc86cf7000092262507f7a735e457ada744356190f5e47f1/IIS-L-12361-lean.zip",
       "written_proof": "notes/HarmonicGroups.md",
       "main_declarations": [
         "HarmonicGroups.A245800"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/233a39b02b2d"
     },
     {
       "id": "IIS-L-18601",
@@ -174,15 +174,15 @@
       "source": "https://oeis.org/A386538",
       "journal_id": "iis:2611.00407",
       "paper_url": "https://isitsolved.com/journal/460c5f19b21a",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "33b4e29da6e292a06c0973ae2f1273973a1a09347cd22321c483ca0343cab1a2",
       "archive_url": "https://files.isitsolved.com/files/33b4e29da6e292a06c0973ae2f1273973a1a09347cd22321c483ca0343cab1a2/IIS-L-18601-lean.zip",
       "written_proof": "papers/HuberDisk.pdf",
       "main_declarations": [
         "HuberDisk.refutes_center_conjecture"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/b5be7fb0110c"
     },
     {
       "id": "posed-1857",
@@ -192,15 +192,15 @@
       "source": "https://arxiv.org/html/2407.00883#S2.Thmthm7",
       "journal_id": "iis:2611.00408",
       "paper_url": "https://isitsolved.com/journal/7216ab31d18a",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "790652b8b5c73f0b3dfdac1d7bd8d016bc543a95337410a427a1f9992e329168",
       "archive_url": "https://files.isitsolved.com/files/790652b8b5c73f0b3dfdac1d7bd8d016bc543a95337410a427a1f9992e329168/posed-1857-lean.zip",
       "written_proof": "papers/signed_chromatic.pdf",
       "main_declarations": [
         "SignedExample.cochromatic_complete_graphs"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/3fe0b7331891"
     },
     {
       "id": "IIS-L-18304",
@@ -210,15 +210,15 @@
       "source": "https://oeis.org/A379600",
       "journal_id": "iis:2611.00409",
       "paper_url": "https://isitsolved.com/journal/f63ab7c15dc2",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "34c57a8196612a43cb39e6d2ec69a0a4c2f34845b6ba9057b8e4b51520b5f761",
       "archive_url": "https://files.isitsolved.com/files/34c57a8196612a43cb39e6d2ec69a0a4c2f34845b6ba9057b8e4b51520b5f761/IIS-L-18304-lean.zip",
       "written_proof": "papers/HuberTriangles.pdf",
       "main_declarations": [
         "HuberTriangle.source_conjecture_false"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/9c30bd523813"
     },
     {
       "id": "IIS-L-18572",
@@ -228,15 +228,15 @@
       "source": "https://oeis.org/A385330",
       "journal_id": "iis:2611.00410",
       "paper_url": "https://isitsolved.com/journal/6ca85e1c79d8",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "afebc7832a60470259bd8af6f9800de7f783973ac7151eb34a5d76eeded2e64b",
       "archive_url": "https://files.isitsolved.com/files/afebc7832a60470259bd8af6f9800de7f783973ac7151eb34a5d76eeded2e64b/IIS-L-18572-lean.zip",
       "written_proof": "papers/RotatingStars.pdf",
       "main_declarations": [
         "RotatingStars.only_overwrite"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Scheduled",
+      "receipt_url": "https://isitsolved.com/lean/receipts/ee1d4ddba503"
     },
     {
       "id": "IIS-L-17075",
@@ -246,7 +246,7 @@
       "source": "https://oeis.org/A354414",
       "journal_id": "iis:2611.00411",
       "paper_url": "https://isitsolved.com/journal/b21af63c7608",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "da7adf3319dcb223a5c4a8268d4cdd2765288d5d75d37bb05032da23664b6212",
       "archive_url": "https://files.isitsolved.com/files/da7adf3319dcb223a5c4a8268d4cdd2765288d5d75d37bb05032da23664b6212/IIS-L-17075-lean.zip",
       "written_proof": "papers/Katsumoto.pdf",
@@ -265,7 +265,7 @@
       "source": "https://oeis.org/A354408",
       "journal_id": "iis:2611.00412",
       "paper_url": "https://isitsolved.com/journal/319b4531735f",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "aab6f3a2ecc3d83eba02690b18e86992581cd6c7795acd8bcc15c1794b84e82f",
       "archive_url": "https://files.isitsolved.com/files/aab6f3a2ecc3d83eba02690b18e86992581cd6c7795acd8bcc15c1794b84e82f/IIS-L-17073-lean.zip",
       "written_proof": "notes/Menage.md",
@@ -285,7 +285,7 @@
       "source": "https://oeis.org/A376798",
       "journal_id": "iis:2611.00413",
       "paper_url": "https://isitsolved.com/journal/0376545ad6ff",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "65429fdc6d43593dea518536b408015b5fdb13584ca61e5211c124996e27938b",
       "archive_url": "https://files.isitsolved.com/files/65429fdc6d43593dea518536b408015b5fdb13584ca61e5211c124996e27938b/IIS-L-18178-lean.zip",
       "written_proof": "papers/PolycubePeriod.pdf",
@@ -304,7 +304,7 @@
       "source": "https://oeis.org/A316232",
       "journal_id": "iis:2611.00414",
       "paper_url": "https://isitsolved.com/journal/73c87c85ba66",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "61d17b19d6b8246de0fb3acbb9b0ad1a8d532f55438b8ce601e0aa87635f5a6e",
       "archive_url": "https://files.isitsolved.com/files/61d17b19d6b8246de0fb3acbb9b0ad1a8d532f55438b8ce601e0aa87635f5a6e/IIS-L-15402-lean.zip",
       "written_proof": "notes/Equalizing.md",
@@ -341,7 +341,7 @@
       "source": "https://mathoverflow.net/questions/383352",
       "journal_id": "iis:2611.00416",
       "paper_url": "https://isitsolved.com/journal/d9b379356b41",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "5439a546a847734f404dbbb0897ab152f6b5931190ae5455fdad8244a374f7a7",
       "archive_url": "https://files.isitsolved.com/files/5439a546a847734f404dbbb0897ab152f6b5931190ae5455fdad8244a374f7a7/IIS-L-36490-lean.zip",
       "written_proof": "notes/Axial.md",
@@ -361,7 +361,7 @@
       "source": "https://oeis.org/A321291",
       "journal_id": "iis:2611.00417",
       "paper_url": "https://isitsolved.com/journal/809776387f37",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "7668c904464a85a13c4050546a5704bb7273a92d5a71829c745da20751a7c57b",
       "archive_url": "https://files.isitsolved.com/files/7668c904464a85a13c4050546a5704bb7273a92d5a71829c745da20751a7c57b/IIS-L-22811-lean.zip",
       "written_proof": "papers/Quartic.pdf",
@@ -380,7 +380,7 @@
       "source": "https://oeis.org/A338885",
       "journal_id": "iis:2611.00418",
       "paper_url": "https://isitsolved.com/journal/1a3b14878e99",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "3e56f3b8cfb3cd1030c837b32c3e98824eb0abac15610f5a5449da61c199692a",
       "archive_url": "https://files.isitsolved.com/files/3e56f3b8cfb3cd1030c837b32c3e98824eb0abac15610f5a5449da61c199692a/IIS-L-16321-lean.zip",
       "written_proof": "notes/Rectangles.md",
@@ -400,7 +400,7 @@
       "source": "https://mathoverflow.net/questions/58717",
       "journal_id": "iis:2611.00419",
       "paper_url": "https://isitsolved.com/journal/3522e58d0922",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "036084d9fea4a27813da15336915da25429511b366c85715eeab34e536a49e3f",
       "archive_url": "https://files.isitsolved.com/files/036084d9fea4a27813da15336915da25429511b366c85715eeab34e536a49e3f/IIS-L-29061-lean.zip",
       "written_proof": "notes/SquarePencil.md",
@@ -418,7 +418,7 @@
       "source": "https://mathoverflow.net/questions/468731",
       "journal_id": "iis:2611.00420",
       "paper_url": "https://isitsolved.com/journal/1ac814d8ca0f",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "19b82fb2c7030efa8c1c92ce07ce48ff53b34fc4e956a6c8ad62b548d9018920",
       "archive_url": "https://files.isitsolved.com/files/19b82fb2c7030efa8c1c92ce07ce48ff53b34fc4e956a6c8ad62b548d9018920/IIS-L-34901-lean.zip",
       "written_proof": "notes/ExponentialBarrier.md",
@@ -436,7 +436,7 @@
       "source": "https://mathoverflow.net/questions/179651",
       "journal_id": "iis:2611.00421",
       "paper_url": "https://isitsolved.com/journal/891e6fbcf6c9",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "ec917c0ab92f81fce7988658340e4625c56b991aa81260f8da7b897b9dc1ba9c",
       "archive_url": "https://files.isitsolved.com/files/ec917c0ab92f81fce7988658340e4625c56b991aa81260f8da7b897b9dc1ba9c/IIS-L-29234-lean.zip",
       "written_proof": "notes/Covariance.md",
@@ -455,7 +455,7 @@
       "source": "https://oeis.org/A306473",
       "journal_id": "iis:2611.00422",
       "paper_url": "https://isitsolved.com/journal/6ad01921a6f3",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "31ad63c060a6320196e88bd670b2095321519d861abf0920eb9f72b1bc199c82",
       "archive_url": "https://files.isitsolved.com/files/31ad63c060a6320196e88bd670b2095321519d861abf0920eb9f72b1bc199c82/IIS-L-22381-lean.zip",
       "written_proof": "papers/Palindromes.pdf",

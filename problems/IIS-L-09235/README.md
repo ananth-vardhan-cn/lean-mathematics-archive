@@ -2,13 +2,13 @@
 
 The level-n Sierpiński carpet graph has domination number 2^(3n−2)+2 for every n ≥ 2.
 
-**iis:2611.00403** · IIS-L-09235 · Journal status on 29 November 2026: Reported.
+**iis:2611.00403** · IIS-L-09235 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A291775) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-09235) · [Journal paper](https://isitsolved.com/journal/e5d246664de7)
 
 ## Verification
 
-The site has scheduled a Lean replay for this archive. [Public receipt](https://isitsolved.com/lean/receipts/c0cb73d01bec)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/c0cb73d01bec) · [Receipt JSON](receipt.json)
 
 - `Carpet.grid_domination_number`
 

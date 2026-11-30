@@ -2,13 +2,13 @@
 
 At step 95, Huber’s greedy primitive right triangle has semiperimeter 10353. A different primitive right triangle of semiperimeter 10234 strictly encloses the preceding one.
 
-**iis:2611.00409** · IIS-L-18304 · Journal status on 29 November 2026: Reported.
+**iis:2611.00409** · IIS-L-18304 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A379600) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-18304) · [Journal paper](https://isitsolved.com/journal/f63ab7c15dc2)
 
 ## Verification
 
-The site has received the paper and archive. A site replay slot has yet to be reserved.
+The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/9c30bd523813)
 
 - `HuberTriangle.source_conjecture_false`
 

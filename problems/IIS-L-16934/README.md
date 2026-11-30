@@ -2,7 +2,7 @@
 
 Write each positive integer in its lazy Lucas representation and count its ones. Among any four consecutive integers, at least one is not divisible by its own count.
 
-**iis:2611.00405** · IIS-L-16934 · Journal status on 29 November 2026: Reported.
+**iis:2611.00405** · IIS-L-16934 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A351721) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-16934) · [Journal paper](https://isitsolved.com/journal/bb70fbadf24f)
 

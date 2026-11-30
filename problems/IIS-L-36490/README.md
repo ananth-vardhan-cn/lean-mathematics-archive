@@ -2,7 +2,7 @@
 
 Skutin’s union of normalized lattice images on an axis is a subgroup for an algebraic additive-group action. A six-dimensional multiplicative-group action gives a union containing 2 and 7 but missing 1. For the zero operator the stipulated least scale does not exist.
 
-**iis:2611.00416** · IIS-L-36490 · Journal status on 29 November 2026: Reported.
+**iis:2611.00416** · IIS-L-36490 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://mathoverflow.net/questions/383352) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-36490) · [Journal paper](https://isitsolved.com/journal/d9b379356b41)
 

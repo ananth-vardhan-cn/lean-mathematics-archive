@@ -2,7 +2,7 @@
 
 Dobbelaere’s greedy fourth-power sequence satisfies a(n) = 2a(n−12) for every n > 25. Its terms consist of twelve explicitly determined odd seeds times powers of two.
 
-**iis:2611.00417** · IIS-L-22811 · Journal status on 29 November 2026: Reported.
+**iis:2611.00417** · IIS-L-22811 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A321291) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-22811) · [Journal paper](https://isitsolved.com/journal/809776387f37)
 

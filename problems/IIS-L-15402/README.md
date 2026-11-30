@@ -2,7 +2,7 @@
 
 Starting from a pair of numbers, a shortest walk that makes them equal can finish arbitrarily far above a value reachable by a longer walk. From (18, 0), a shortest walk reaches (80, 80), while a longer walk reaches (64, 64).
 
-**iis:2611.00414** · IIS-L-15402 · Journal status on 29 November 2026: Reported.
+**iis:2611.00414** · IIS-L-15402 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A316232) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-15402) · [Journal paper](https://isitsolved.com/journal/73c87c85ba66)
 

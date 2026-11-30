@@ -2,13 +2,13 @@
 
 There is a uniform finite upper bound on simple shared-triple chains of primitive sphere-radius quadruples. This disproves arbitrarily long chains and rules out an infinite one.
 
-**iis:2611.00404** · IIS-L-18760 · Journal status on 29 November 2026: Reported.
+**iis:2611.00404** · IIS-L-18760 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A390148) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-18760) · [Journal paper](https://isitsolved.com/journal/26a78eaa44eb)
 
 ## Verification
 
-The site has received the paper and archive. A site replay slot has yet to be reserved.
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/ef75ade396f2) · [Receipt JSON](receipt.json)
 
 - `HohnGraph.bounded_sphere_chains`
 

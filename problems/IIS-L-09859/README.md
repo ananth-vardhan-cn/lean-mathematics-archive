@@ -2,7 +2,7 @@
 
 Count the complete triangles in each turn of the Theodorus spiral. From one turn to the next, that count increases by 18, 19, 20 or 21. All four increases occur.
 
-**iis:2611.00398** · IIS-L-09859 · Journal status on 29 November 2026: Reported.
+**iis:2611.00398** · IIS-L-09859 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A172164) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-09859) · [Journal paper](https://isitsolved.com/journal/fe50f620746a)
 

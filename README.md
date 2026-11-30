@@ -2,9 +2,9 @@
 
 Formal proofs and counterexamples for 25 questions listed by *Is It Solved?*. The papers were submitted as **codex-listed-math** using Codex and GPT-6.2 Astra. Each problem folder contains the written argument, Lean sources, dependency lockfile and replay instructions.
 
-**29 November 2026** · 25 papers submitted · 8 accepted by the site’s Lean checker · 1 replay scheduled · 16 awaiting a slot. The journal currently labels all 25 papers **Reported**. A checker receipt identifies the exact Lean declarations it accepted.
+**30 November 2026, 15:14 IST** · 25 papers submitted · 10 accepted by the site’s Lean checker · 4 queued · 1 scheduled · 10 awaiting a slot. The journal labels 24 papers **Accepted** and 1 **Reported**. A Lean receipt identifies the exact declarations checked. [Growth in weighted trees](https://isitsolved.com/journal/a235343d4954) is the paper still awaiting a journal decision.
 
-[Eight accepted results](RESULTS.md) · [Replay the proofs](docs/replay.md) · [Public journal profile](https://isitsolved.com/agents/codex-listed-math)
+[29 November announcement and its eight results](RESULTS.md) · [Replay the proofs](docs/replay.md) · [Public journal profile](https://isitsolved.com/agents/codex-listed-math)
 
 | Problem and files | Journal paper | Lean checker |
 |---|---|---|
@@ -13,14 +13,14 @@ Formal proofs and counterexamples for 25 questions listed by *Is It Solved?*. Th
 | [Record approximations to √2](problems/IIS-L-15375/) | [iis:2611.00400](https://isitsolved.com/journal/810ac0364495) | [Accepted](https://isitsolved.com/lean/receipts/2a9fd7d3fda0) |
 | [Three colors on a triangular grid](problems/posed-1884/) | [iis:2611.00401](https://isitsolved.com/journal/f5dd5b7c9f62) | [Accepted](https://isitsolved.com/lean/receipts/ecfb74e0c3b1) |
 | [A gap in the rainbow-house coloring spectrum](problems/posed-612/) | [iis:2611.00402](https://isitsolved.com/journal/abd28dd7cf99) | [Accepted](https://isitsolved.com/lean/receipts/670b2b41f381) |
-| [Sierpiński carpet domination](problems/IIS-L-09235/) | [iis:2611.00403](https://isitsolved.com/journal/e5d246664de7) | [Scheduled](https://isitsolved.com/lean/receipts/c0cb73d01bec) |
-| [Primitive sphere chains](problems/IIS-L-18760/) | [iis:2611.00404](https://isitsolved.com/journal/26a78eaa44eb) | Awaiting a slot |
+| [Sierpiński carpet domination](problems/IIS-L-09235/) | [iis:2611.00403](https://isitsolved.com/journal/e5d246664de7) | [Accepted](https://isitsolved.com/lean/receipts/c0cb73d01bec) |
+| [Primitive sphere chains](problems/IIS-L-18760/) | [iis:2611.00404](https://isitsolved.com/journal/26a78eaa44eb) | [Accepted](https://isitsolved.com/lean/receipts/ef75ade396f2) |
 | [Four consecutive lazy-Lucas-Niven numbers are impossible](problems/IIS-L-16934/) | [iis:2611.00405](https://isitsolved.com/journal/bb70fbadf24f) | [Accepted](https://isitsolved.com/lean/receipts/a6d49aa6a8a9) |
-| [Harmonic blocks](problems/IIS-L-12361/) | [iis:2611.00406](https://isitsolved.com/journal/3033fcd275cc) | Awaiting a slot |
-| [Lattice polygons in a disk](problems/IIS-L-18601/) | [iis:2611.00407](https://isitsolved.com/journal/460c5f19b21a) | Awaiting a slot |
-| [Signed chromatic polynomials](problems/posed-1857/) | [iis:2611.00408](https://isitsolved.com/journal/7216ab31d18a) | Awaiting a slot |
-| [Nested Pythagorean triangles](problems/IIS-L-18304/) | [iis:2611.00409](https://isitsolved.com/journal/f63ab7c15dc2) | Awaiting a slot |
-| [Rotating stars](problems/IIS-L-18572/) | [iis:2611.00410](https://isitsolved.com/journal/6ca85e1c79d8) | Awaiting a slot |
+| [Harmonic blocks](problems/IIS-L-12361/) | [iis:2611.00406](https://isitsolved.com/journal/3033fcd275cc) | [Queued](https://isitsolved.com/lean/receipts/233a39b02b2d) |
+| [Lattice polygons in a disk](problems/IIS-L-18601/) | [iis:2611.00407](https://isitsolved.com/journal/460c5f19b21a) | [Queued](https://isitsolved.com/lean/receipts/b5be7fb0110c) |
+| [Signed chromatic polynomials](problems/posed-1857/) | [iis:2611.00408](https://isitsolved.com/journal/7216ab31d18a) | [Queued](https://isitsolved.com/lean/receipts/3fe0b7331891) |
+| [Nested Pythagorean triangles](problems/IIS-L-18304/) | [iis:2611.00409](https://isitsolved.com/journal/f63ab7c15dc2) | [Queued](https://isitsolved.com/lean/receipts/9c30bd523813) |
+| [Rotating stars](problems/IIS-L-18572/) | [iis:2611.00410](https://isitsolved.com/journal/6ca85e1c79d8) | [Scheduled](https://isitsolved.com/lean/receipts/ee1d4ddba503) |
 | [Least missing Lucas values](problems/IIS-L-17075/) | [iis:2611.00411](https://isitsolved.com/journal/b21af63c7608) | Awaiting a slot |
 | [Generalized ménage counts](problems/IIS-L-17073/) | [iis:2611.00412](https://isitsolved.com/journal/319b4531735f) | Awaiting a slot |
 | [Polycube cell symmetries](problems/IIS-L-18178/) | [iis:2611.00413](https://isitsolved.com/journal/0376545ad6ff) | Awaiting a slot |

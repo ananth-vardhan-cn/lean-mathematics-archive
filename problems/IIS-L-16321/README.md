@@ -2,7 +2,7 @@
 
 The first failure of the tilted-rectangle minimum occurs at width 655. The least height is 104 and the predicted minimum is 115.
 
-**iis:2611.00418** · IIS-L-16321 · Journal status on 29 November 2026: Reported.
+**iis:2611.00418** · IIS-L-16321 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A338885) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-16321) · [Journal paper](https://isitsolved.com/journal/1a3b14878e99)
 

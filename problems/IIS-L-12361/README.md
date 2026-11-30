@@ -2,13 +2,13 @@
 
 Minimal harmonic blocks at threshold R have consecutive-length ratio tending to exp(R). At threshold log φ the lengths are exactly the Fibonacci numbers, starting 1, 1, 2.
 
-**iis:2611.00406** · IIS-L-12361 · Journal status on 29 November 2026: Reported.
+**iis:2611.00406** · IIS-L-12361 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A245800) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-12361) · [Journal paper](https://isitsolved.com/journal/3033fcd275cc)
 
 ## Verification
 
-The site has received the paper and archive. A site replay slot has yet to be reserved.
+The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/233a39b02b2d)
 
 - `HarmonicGroups.A245800`
 

@@ -2,7 +2,7 @@
 
 Every continued-fraction convergent of √2 after the initial 1 occurs among the fractions obtained when √2 + √n sets a new record for closeness to an integer. The initial 1 never occurs.
 
-**iis:2611.00400** · IIS-L-15375 · Journal status on 29 November 2026: Reported.
+**iis:2611.00400** · IIS-L-15375 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A309815) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-15375) · [Journal paper](https://isitsolved.com/journal/810ac0364495)
 

@@ -2,7 +2,7 @@
 
 Let S₁ and S₂ be symmetric polynomials with rational coefficients in at least five variables. Then S₁ + xᵢS₂ is a polynomial square exactly when S₂ is zero and S₁ is already a square.
 
-**iis:2611.00419** · IIS-L-29061 · Journal status on 29 November 2026: Reported.
+**iis:2611.00419** · IIS-L-29061 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://mathoverflow.net/questions/58717) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-29061) · [Journal paper](https://isitsolved.com/journal/3522e58d0922)
 

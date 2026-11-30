@@ -2,7 +2,7 @@
 
 The generalized ménage counts increase strictly with the gcd of the displacement and the size, apart from the specified six-seat exception.
 
-**iis:2611.00412** · IIS-L-17073 · Journal status on 29 November 2026: Reported.
+**iis:2611.00412** · IIS-L-17073 · Journal status on 30 November 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A354408) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-17073) · [Journal paper](https://isitsolved.com/journal/319b4531735f)
 
