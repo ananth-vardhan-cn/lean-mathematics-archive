@@ -2,13 +2,13 @@
 
 At radius eight a half-lattice center permits polygon area 189, exceeding the lattice-centered maximum 186.
 
-**iis:2611.00407** · IIS-L-18601 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00407** · IIS-L-18601 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A386538) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-18601) · [Journal paper](https://isitsolved.com/journal/460c5f19b21a)
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/b5be7fb0110c)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/b5be7fb0110c) · [Receipt JSON](receipt.json)
 
 - `HuberDisk.refutes_center_conjecture`
 

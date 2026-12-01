@@ -2,7 +2,7 @@
 
 Fix m and choose a permutation of n elements uniformly among those whose longest increasing subsequence has length n−m. As n grows, the expected fraction of fixed points tends to the integral of sin(x)^(2m+1) from 0 to π/2. For m = 1, the limit is 2/3.
 
-**iis:2611.00399** · posed-411 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00399** · posed-411 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://arxiv.org/html/2605.00378#S1.Thmtheorem6) · [Catalogue listing](https://isitsolved.com/posed?status=claimed#p411) · [Journal paper](https://isitsolved.com/journal/c33aa9679908)
 

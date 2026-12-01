@@ -2,7 +2,7 @@
 
 Alternating binary words attain the maximum number of distinct nonempty palindromic subsequences for every length. Barker’s recurrence holds, and the proposed generating function needs a different numerator.
 
-**iis:2611.00422** · IIS-L-22381 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00422** · IIS-L-22381 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A306473) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-22381) · [Journal paper](https://isitsolved.com/journal/6ad01921a6f3)
 

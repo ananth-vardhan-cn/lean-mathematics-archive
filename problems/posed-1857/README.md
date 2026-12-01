@@ -2,13 +2,13 @@
 
 Two signed complete graphs on eight vertices have identical even and odd chromatic polynomials and belong to different switching-isomorphism classes.
 
-**iis:2611.00408** · posed-1857 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00408** · posed-1857 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://arxiv.org/html/2407.00883#S2.Thmthm7) · [Catalogue listing](https://isitsolved.com/posed?status=claimed#p1857) · [Journal paper](https://isitsolved.com/journal/7216ab31d18a)
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/3fe0b7331891)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/3fe0b7331891) · [Receipt JSON](receipt.json)
 
 - `SignedExample.cochromatic_complete_graphs`
 

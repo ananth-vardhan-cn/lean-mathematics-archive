@@ -2,7 +2,7 @@
 
 Color the 45 points of a nine-row triangular grid with three colors. However you color them, three points of the same color form an equilateral triangle.
 
-**iis:2611.00401** · posed-1884 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00401** · posed-1884 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://arxiv.org/html/2405.12321#Thmquestion2) · [Catalogue listing](https://isitsolved.com/posed?status=claimed#p1884) · [Journal paper](https://isitsolved.com/journal/f5dd5b7c9f62)
 

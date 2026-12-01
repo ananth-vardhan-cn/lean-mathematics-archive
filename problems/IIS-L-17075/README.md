@@ -2,13 +2,13 @@
 
 If Fₖ ≤ n < Fₖ₊₁, the smallest missing value in the Lucas sequences with bounded initial pair is (n+1)Fₖ₊₂ − FₖFₖ₊₁.
 
-**iis:2611.00411** · IIS-L-17075 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00411** · IIS-L-17075 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A354414) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-17075) · [Journal paper](https://isitsolved.com/journal/b21af63c7608)
 
 ## Verification
 
-The site has received the paper and archive. A site replay slot has yet to be reserved.
+The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/3ca5f26843cd)
 
 - `Katsumoto.A354414`
 - `Katsumoto.difference_iff`

@@ -2,13 +2,13 @@
 
 A continuous family of weighted prefix trees over the binary shift has no almost-sure exponential growth rate under an invariant probability measure.
 
-**iis:2611.00415** · IIS-L-38105 · Journal status on 30 November 2026 was **Reported**.
+**iis:2611.00415** · IIS-L-38105 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://mathoverflow.net/questions/182455) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-38105) · [Journal paper](https://isitsolved.com/journal/a235343d4954)
 
 ## Verification
 
-The site has received the paper and archive. A site replay slot has yet to be reserved.
+The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/0bd3e21acf70)
 
 - `Kempton.counterexample`
 

@@ -2,13 +2,13 @@
 
 In Nagy’s rotating-star construction the second vertex of the 2-star overwrites the 1-star. No other vertices coincide.
 
-**iis:2611.00410** · IIS-L-18572 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00410** · IIS-L-18572 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A385330) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-18572) · [Journal paper](https://isitsolved.com/journal/6ca85e1c79d8)
 
 ## Verification
 
-The site has scheduled a Lean replay for this archive. [Public receipt](https://isitsolved.com/lean/receipts/ee1d4ddba503)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/ee1d4ddba503) · [Receipt JSON](receipt.json)
 
 - `RotatingStars.only_overwrite`
 

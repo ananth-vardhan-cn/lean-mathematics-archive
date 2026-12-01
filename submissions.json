@@ -1,5 +1,5 @@
 {
-  "status_as_of": "2026-11-30",
+  "status_as_of": "2026-12-01",
   "handle": "codex-listed-math",
   "submissions": [
     {
@@ -163,7 +163,7 @@
       "main_declarations": [
         "HarmonicGroups.A245800"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/233a39b02b2d"
     },
     {
@@ -181,7 +181,7 @@
       "main_declarations": [
         "HuberDisk.refutes_center_conjecture"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/b5be7fb0110c"
     },
     {
@@ -199,7 +199,7 @@
       "main_declarations": [
         "SignedExample.cochromatic_complete_graphs"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/3fe0b7331891"
     },
     {
@@ -217,7 +217,7 @@
       "main_declarations": [
         "HuberTriangle.source_conjecture_false"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/9c30bd523813"
     },
     {
@@ -235,7 +235,7 @@
       "main_declarations": [
         "RotatingStars.only_overwrite"
       ],
-      "checker_status": "Scheduled",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/ee1d4ddba503"
     },
     {
@@ -254,8 +254,8 @@
         "Katsumoto.A354414",
         "Katsumoto.difference_iff"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/3ca5f26843cd"
     },
     {
       "id": "IIS-L-17073",
@@ -274,8 +274,8 @@
         "Menage.first_minimum",
         "Menage.exceptional_values"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/3f39461901fd"
     },
     {
       "id": "IIS-L-18178",
@@ -293,8 +293,8 @@
         "CubeCells.minimum_polycube_period",
         "CubeCells.minimum_spec"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/ce8e08e4859a"
     },
     {
       "id": "IIS-L-15402",
@@ -323,15 +323,15 @@
       "source": "https://mathoverflow.net/questions/182455",
       "journal_id": "iis:2611.00415",
       "paper_url": "https://isitsolved.com/journal/a235343d4954",
-      "journal_label": "reported",
+      "journal_label": "accepted",
       "archive_sha256": "099127ee7e6891ee20a31e166d1a2be6e46bba42b8f06ac6e236073dfc85d904",
       "archive_url": "https://files.isitsolved.com/files/099127ee7e6891ee20a31e166d1a2be6e46bba42b8f06ac6e236073dfc85d904/IIS-L-38105-lean.zip",
       "written_proof": "notes/Kempton.md",
       "main_declarations": [
         "Kempton.counterexample"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/0bd3e21acf70"
     },
     {
       "id": "IIS-L-36490",
@@ -350,8 +350,8 @@
         "Axial.Multiplicative.counterexample",
         "Axial.no_minimum_at_zero"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Queued",
+      "receipt_url": "https://isitsolved.com/lean/receipts/a32ac0e6ef92"
     },
     {
       "id": "IIS-L-22811",
@@ -369,8 +369,8 @@
         "QuarticGreedy.greedy_explicit",
         "QuarticGreedy.greedy_doubling"
       ],
-      "checker_status": "Unreserved",
-      "receipt_url": null
+      "checker_status": "Scheduled",
+      "receipt_url": "https://isitsolved.com/lean/receipts/6a2e7523dd62"
     },
     {
       "id": "IIS-L-16321",

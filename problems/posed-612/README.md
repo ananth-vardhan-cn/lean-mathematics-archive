@@ -2,7 +2,7 @@
 
 In a proper edge-coloring of the complete graph on five vertices, the numbers of colors that can be used while avoiding a house-shaped subgraph with six different edge colors are exactly 5 and 7. Using 6 forces a rainbow house.
 
-**iis:2611.00402** · posed-612 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00402** · posed-612 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://arxiv.org/html/2403.15602#S4.Thmthm2) · [Catalogue listing](https://isitsolved.com/posed?status=claimed#p612) · [Journal paper](https://isitsolved.com/journal/abd28dd7cf99)
 

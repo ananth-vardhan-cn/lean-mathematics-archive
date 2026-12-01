@@ -2,13 +2,13 @@
 
 The minimum number of inequivalent polycube cells minus n/48 is eventually periodic, with least period 48.
 
-**iis:2611.00413** · IIS-L-18178 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00413** · IIS-L-18178 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://oeis.org/A376798) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-18178) · [Journal paper](https://isitsolved.com/journal/0376545ad6ff)
 
 ## Verification
 
-The site has received the paper and archive. A site replay slot has yet to be reserved.
+The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/ce8e08e4859a)
 
 - `CubeCells.minimum_polycube_period`
 - `CubeCells.minimum_spec`

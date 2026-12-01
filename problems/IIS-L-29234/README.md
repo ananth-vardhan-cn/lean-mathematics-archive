@@ -2,7 +2,7 @@
 
 The sharp dimension-independent Euclidean strong-concavity modulus of tr√(diag(p)−ppᵀ) is √2. This refutes the proposed modulus 2 under the standard half-modulus convention.
 
-**iis:2611.00421** · IIS-L-29234 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00421** · IIS-L-29234 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://mathoverflow.net/questions/179651) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-29234) · [Journal paper](https://isitsolved.com/journal/891e6fbcf6c9)
 

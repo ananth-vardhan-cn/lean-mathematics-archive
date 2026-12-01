@@ -2,7 +2,7 @@
 
 For independent exponential(1) increments, the probability of staying above the square-root boundary through time n has exact logarithmic rate −1/2 + log(3/2) − (log 3)/4.
 
-**iis:2611.00420** · IIS-L-34901 · Journal status on 30 November 2026 was **Accepted**.
+**iis:2611.00420** · IIS-L-34901 · Journal status on 1 December 2026 was **Accepted**.
 
 [Original question](https://mathoverflow.net/questions/468731) · [Catalogue listing](https://isitsolved.com/longlist/IIS-L-34901) · [Journal paper](https://isitsolved.com/journal/1ac814d8ca0f)
 
