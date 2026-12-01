@@ -8,7 +8,7 @@ A continuous family of weighted prefix trees over the binary shift has no almost
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/0bd3e21acf70)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/0bd3e21acf70) · [Receipt JSON](receipt.json)
 
 - `Kempton.counterexample`
 

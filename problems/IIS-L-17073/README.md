@@ -8,7 +8,7 @@ The generalized ménage counts increase strictly with the gcd of the displacemen
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/3f39461901fd)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/3f39461901fd) · [Receipt JSON](receipt.json)
 
 - `Menage.strict_gcd_order`
 - `Menage.first_minimum`

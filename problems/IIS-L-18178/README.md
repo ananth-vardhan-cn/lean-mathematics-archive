@@ -8,7 +8,7 @@ The minimum number of inequivalent polycube cells minus n/48 is eventually perio
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/ce8e08e4859a)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/ce8e08e4859a) · [Receipt JSON](receipt.json)
 
 - `CubeCells.minimum_polycube_period`
 - `CubeCells.minimum_spec`

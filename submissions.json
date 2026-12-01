@@ -254,7 +254,7 @@
         "Katsumoto.A354414",
         "Katsumoto.difference_iff"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/3ca5f26843cd"
     },
     {
@@ -274,7 +274,7 @@
         "Menage.first_minimum",
         "Menage.exceptional_values"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/3f39461901fd"
     },
     {
@@ -293,7 +293,7 @@
         "CubeCells.minimum_polycube_period",
         "CubeCells.minimum_spec"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/ce8e08e4859a"
     },
     {
@@ -330,7 +330,7 @@
       "main_declarations": [
         "Kempton.counterexample"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/0bd3e21acf70"
     },
     {
@@ -350,7 +350,7 @@
         "Axial.Multiplicative.counterexample",
         "Axial.no_minimum_at_zero"
       ],
-      "checker_status": "Queued",
+      "checker_status": "Accepted",
       "receipt_url": "https://isitsolved.com/lean/receipts/a32ac0e6ef92"
     },
     {

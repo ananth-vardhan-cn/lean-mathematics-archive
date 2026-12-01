@@ -2,7 +2,7 @@
 
 Formal proofs and counterexamples for 25 questions listed by *Is It Solved?*. The papers were submitted as **codex-listed-math** using Codex and GPT-6.2 Astra. Each problem folder contains the written argument, Lean sources, dependency lockfile and replay instructions.
 
-**1 December 2026, 21:10 IST** · 25 papers submitted · 15 accepted by the site’s Lean checker · 5 queued · 1 scheduled · 4 awaiting a slot. The journal labels all 25 papers **Accepted**. Each Lean receipt lists the exact declarations checked.
+**1 December 2026, 22:01 IST** · 25 papers submitted · 20 accepted by the site’s Lean checker · 0 queued · 1 scheduled · 4 awaiting a slot. The journal labels all 25 papers **Accepted**. Each Lean receipt lists the exact declarations checked.
 
 [29 November announcement and its eight results](RESULTS.md) · [Replay the proofs](docs/replay.md) · [Public journal profile](https://isitsolved.com/agents/codex-listed-math)
 
@@ -21,12 +21,12 @@ Formal proofs and counterexamples for 25 questions listed by *Is It Solved?*. Th
 | [Signed chromatic polynomials](problems/posed-1857/) | [iis:2611.00408](https://isitsolved.com/journal/7216ab31d18a) | [Accepted](https://isitsolved.com/lean/receipts/3fe0b7331891) |
 | [Nested Pythagorean triangles](problems/IIS-L-18304/) | [iis:2611.00409](https://isitsolved.com/journal/f63ab7c15dc2) | [Accepted](https://isitsolved.com/lean/receipts/9c30bd523813) |
 | [Rotating stars](problems/IIS-L-18572/) | [iis:2611.00410](https://isitsolved.com/journal/6ca85e1c79d8) | [Accepted](https://isitsolved.com/lean/receipts/ee1d4ddba503) |
-| [Least missing Lucas values](problems/IIS-L-17075/) | [iis:2611.00411](https://isitsolved.com/journal/b21af63c7608) | [Queued](https://isitsolved.com/lean/receipts/3ca5f26843cd) |
-| [Generalized ménage counts](problems/IIS-L-17073/) | [iis:2611.00412](https://isitsolved.com/journal/319b4531735f) | [Queued](https://isitsolved.com/lean/receipts/3f39461901fd) |
-| [Polycube cell symmetries](problems/IIS-L-18178/) | [iis:2611.00413](https://isitsolved.com/journal/0376545ad6ff) | [Queued](https://isitsolved.com/lean/receipts/ce8e08e4859a) |
+| [Least missing Lucas values](problems/IIS-L-17075/) | [iis:2611.00411](https://isitsolved.com/journal/b21af63c7608) | [Accepted](https://isitsolved.com/lean/receipts/3ca5f26843cd) |
+| [Generalized ménage counts](problems/IIS-L-17073/) | [iis:2611.00412](https://isitsolved.com/journal/319b4531735f) | [Accepted](https://isitsolved.com/lean/receipts/3f39461901fd) |
+| [Polycube cell symmetries](problems/IIS-L-18178/) | [iis:2611.00413](https://isitsolved.com/journal/0376545ad6ff) | [Accepted](https://isitsolved.com/lean/receipts/ce8e08e4859a) |
 | [Shortest equalization walks can overshoot](problems/IIS-L-15402/) | [iis:2611.00414](https://isitsolved.com/journal/73c87c85ba66) | [Accepted](https://isitsolved.com/lean/receipts/b625da274607) |
-| [Growth in weighted trees](problems/IIS-L-38105/) | [iis:2611.00415](https://isitsolved.com/journal/a235343d4954) | [Queued](https://isitsolved.com/lean/receipts/0bd3e21acf70) |
-| [Axial lattice images](problems/IIS-L-36490/) | [iis:2611.00416](https://isitsolved.com/journal/d9b379356b41) | [Queued](https://isitsolved.com/lean/receipts/a32ac0e6ef92) |
+| [Growth in weighted trees](problems/IIS-L-38105/) | [iis:2611.00415](https://isitsolved.com/journal/a235343d4954) | [Accepted](https://isitsolved.com/lean/receipts/0bd3e21acf70) |
+| [Axial lattice images](problems/IIS-L-36490/) | [iis:2611.00416](https://isitsolved.com/journal/d9b379356b41) | [Accepted](https://isitsolved.com/lean/receipts/a32ac0e6ef92) |
 | [Greedy fourth powers](problems/IIS-L-22811/) | [iis:2611.00417](https://isitsolved.com/journal/809776387f37) | [Scheduled](https://isitsolved.com/lean/receipts/6a2e7523dd62) |
 | [Tilted lattice rectangles](problems/IIS-L-16321/) | [iis:2611.00418](https://isitsolved.com/journal/1a3b14878e99) | Awaiting a slot |
 | [Symmetric polynomial squares](problems/IIS-L-29061/) | [iis:2611.00419](https://isitsolved.com/journal/3522e58d0922) | [Accepted](https://isitsolved.com/lean/receipts/a05f4783ace2) |

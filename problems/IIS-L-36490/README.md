@@ -8,7 +8,7 @@ Skutin’s union of normalized lattice images on an axis is a subgroup for an al
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/a32ac0e6ef92)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/a32ac0e6ef92) · [Receipt JSON](receipt.json)
 
 - `Axial.AdditiveAction.subgroup`
 - `Axial.Multiplicative.counterexample`

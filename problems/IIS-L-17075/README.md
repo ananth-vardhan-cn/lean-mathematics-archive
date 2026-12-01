@@ -8,7 +8,7 @@ If Fₖ ≤ n < Fₖ₊₁, the smallest missing value in the Lucas sequences wi
 
 ## Verification
 
-The site has queued this archive for a Lean replay. [Public receipt](https://isitsolved.com/lean/receipts/3ca5f26843cd)
+The site’s Lean checker accepted the declarations below. [Public receipt](https://isitsolved.com/lean/receipts/3ca5f26843cd) · [Receipt JSON](receipt.json)
 
 - `Katsumoto.A354414`
 - `Katsumoto.difference_iff`
